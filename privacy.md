@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy policy
 
-_Last updated: 2026-12-03 (the subscription and its trial reminder)_
+_Last updated: 2026-12-04 (Noter is a paid app; the subscription is gone)_
 
 Noter (listed on Google Play as Noter – notes & databases) shows and edits notes in **your own Notion workspace**. It has no server that keeps your data
 (only a small sign-in helper that stores nothing, see below), no analytics, no advertising and no
@@ -76,24 +76,15 @@ crash reporting.
   Android's own backup (to your Google account, if you turned that on) and in a transfer to a new
   phone.
 
-## Subscription
+## Buying Noter
 
-Noter is sold as a subscription by Google Play under [Google's terms and privacy policy](https://policies.google.com/privacy).
-The app never sees your payment details. It asks Google Play whether your subscription (or its
-free trial) is active and keeps that answer, with the time it was checked, on your phone (not
-backed up), so it opens when you're offline. When you start the free trial, it also keeps the
-date the trial ends on your phone (not backed up), to remind you two days before. Nothing about
-your subscription is sent to Notion or to Noter's sign-in helper.
+Noter is a paid app: you buy it once in Google Play, under [Google's terms and privacy policy](https://policies.google.com/privacy).
+The app itself sells nothing, never sees your payment details and doesn't check your purchase.
 
 ## Permissions
 
 - **Internet**, to reach Notion's API and the sign-in helper, download the images in your notes and download a page
   you share to the app.
-- **Notifications** (Android 13+, optional, asked when a free trial starts): only for the reminder
-  two days before the free trial ends.
-- **Run at startup**, **wake lock** and **foreground service**: added by Android's WorkManager
-  library, which schedules that reminder and keeps it scheduled after the phone restarts.
-- **Google Play billing**: to sell the subscription through Google Play and check whether it is active.
 
 No other permissions: photos and files are chosen in Android's own pickers, and photos are taken
 with the phone's own camera app, which need none.
