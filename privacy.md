@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy policy
 
-_Last updated: 2026-12-04 (Noter is a paid app; the subscription is gone)_
+_Last updated: 2026-12-23 (says more fully what stays on the phone)_
 
 Noter (listed on Google Play as Noter – notes & databases) shows and edits notes in **your own Notion workspace**. It has no server that keeps your data
 (only a small sign-in helper that stores nothing, see below), no analytics, no advertising and no
@@ -61,7 +61,11 @@ crash reporting.
 
 - **Your tokens** (with each workspace's name, whether it is a personal access token, and the link to your profile picture), and which workspaces you folded away on Home, encrypted with the Android Keystore. For Connect to Notion also its refresh token and Notion's ID
   of the workspace, and during a sign-in a one-time key to open what the helper sends back. They
-  are never included in a backup.
+  are never included in a backup. When the Keystore of a phone keeps failing, the tokens are kept in the app's own
+  folder without that encryption (other apps can't read it) until it works again.
+- **Which Notion workspaces are connected** (Notion's own IDs of them), so that the copies of one account never show under another. Never in a backup.
+- **The people of each workspace** (their Notion ID and name, or their e-mail address when Notion gives no name), so that person properties and mentions show who is
+  meant. Never in a backup, and deleted when you remove the workspace.
 - **A copy of your notes** (titles, properties and content of the notes and pages you have seen),
   the list of databases and pages Home shows (their names and icons), the views of the databases you opened (their names, filters, sorts and settings, and which notes they showed), the custom emojis of your workspace (names and image links), which workspace each page and
   database is in (marked with a short code made from the token, not the token itself), and the list of changes that
@@ -69,7 +73,10 @@ crash reporting.
   never included in a backup; Notion is the real copy.
 - **Images you have seen**, in the app's cache folder (up to 100 MB), so they don't have to be
   downloaded again. Android may clear this folder when space runs low; it is never backed up.
-- **Your settings**: per database, the Notion view it shows; the databases you
+  Removing a workspace deletes them (all of them: images still needed are downloaded again).
+- **Shortcuts** to a note or database (hold Noter's icon): their name and icon are kept by Android's launcher. One you dragged to the home screen stays
+  there until you remove it, also after you removed its workspace.
+- **Your settings**: per database, the Notion view it shows and the order you dragged its view tabs into; the databases you
   pinned (their IDs, names and icons), pinned notes and pages, the databases and pages you hid from Home (their IDs, names and icons),
   theme and dynamic colour.
  Only these settings may be included in
@@ -91,8 +98,10 @@ with the phone's own camera app, which need none.
 
 ## Deleting your data
 
-- *Settings › Workspaces › Remove* removes that workspace's token; removing the last one also
-  removes the copy of your notes.
+- *Settings › Workspaces › Remove* removes that workspace's token and everything the phone kept
+  of that workspace: the copies of its notes, pages and databases, the images downloaded for them, its pins and hidden entries, and
+  changes that were still waiting to be sent to it (they are not sent). Removing the last one
+  removes every copy.
 - Uninstalling the app removes everything it stored on your phone.
 - To stop the app's access to Notion completely, revoke the token at
   <https://www.notion.so/developers/tokens> (or delete the integration, if you used one). For
