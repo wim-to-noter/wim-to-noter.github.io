@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy policy
 
-_Last updated: 2026-12-26 (the free trial, and buying Noter inside the app)_
+_Last updated: 2026-12-29 (the free trial, and buying Noter inside the app)_
 
 Noter (listed on Google Play as Noter – notes & databases) shows and edits notes in **your own Notion workspace**. It has no server that keeps your data
 (only a small sign-in helper, which remembers when a free trial started and nothing else, see below), no analytics, no advertising and no
@@ -89,7 +89,7 @@ crash reporting.
 - **Whether you bought Noter and when your free trial ends**, so that Noter also opens offline. Never in a backup.
 - **Your settings**: per database, the Notion view it shows and the order you dragged its view tabs into; the databases you
   pinned (their IDs, names and icons), pinned notes and pages, the databases and pages you hid from Home (their IDs, names and icons),
-  theme and dynamic colour.
+  how many columns a view shows, theme and dynamic colour.
  Only these settings may be included in
   Android's own backup (to your Google account, if you turned that on) and in a transfer to a new
   phone.
